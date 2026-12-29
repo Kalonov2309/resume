@@ -114,7 +114,7 @@ p3Title: 'Salon Queue', p3Desc: 'Queue booking for a salon in Khujand, from phon
             <div id="projects" style={{ maxWidth: '900px', margin: '0 auto', padding: '0 18px' }}>
         <h2 style={{ textAlign: 'center', fontSize: '26px', fontWeight: '800' }}>{t.projTitle}</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '14px', marginTop: '20px' }}>
-          <href="https://t.me/kalonov_2309" target="_blank" rel="noreferrer" style={{ background: '#0f172a', border: '1px solid #1e293b', borderRadius: '20px', padding: '24px', textDecoration: 'none', color: 'white', display: 'block' }}>
+          <a href="https://t.me/kalonov_2309" target="_blank" rel="noreferrer" style={{ background: '#0f172a', border: '1px solid #1e293b', borderRadius: '20px', padding: '24px', textDecoration: 'none', color: 'white', display: 'block' }}>
             <div style={{ fontSize: '32px' }}>🌐</div><h3 style={{ margin: '10px 0 5px' }}>{t.p1Title}</h3><p style={{ color: '#94a3b8', fontSize: '14px', lineHeight: '1.6' }}>{t.p1Desc}</p><span style={{ color: '#00e5ff', fontSize: '14px' }}>{t.view}</span>
           </a>
           <a href="https://kalonov2309.github.io/bozor/" target="_blank" rel="noreferrer" style={{ background: '#0f172a', border: '1px solid #1e293b', borderRadius: '20px', padding: '24px', textDecoration: 'none', color: 'white', display: 'block' }}>
