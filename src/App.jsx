@@ -13,7 +13,8 @@ function App() {
       tech: 'Технология', proj: 'Лоиҳа', passion: 'Шавқ',
       skillsTitle: 'Малакаҳои ман', projTitle: 'Лоиҳаҳои ман',
       p1Title: 'Сайти шахсӣ', p1Desc: 'Ҳамин сайт — бо React сохта шудааст. Тез, зебо ва барои телефон.', view: 'Дидан →',
-      p2Title: 'Дӯкони онлайн', p2Desc: 'Лоиҳаи навбатӣ — дӯкони зебо барои телефон ва компютер.', soon: 'Ба наздикӣ →',
+      p2Title: 'Кассаи мағоза', p2Desc: 'Барномаи касса барои мағоза — ҳисоби фурӯш ва молҳо.', soon: 'Дидан →',
+p3Title: 'Навбати салон', p3Desc: 'Сабти навбат барои салон дар Хуҷанд, аз телефон.', 
       contactTitle: 'Бо ман тамос гир!',
       contactDesc: 'Барои лоиҳа, кор ё савол — нависед, зуд ҷавоб медиҳам.',
       footer: '© 2026 Kalonov Maqsud — Хуҷанд'
@@ -27,7 +28,8 @@ function App() {
       tech: 'Технологии', proj: 'Проекта', passion: 'Страсть',
       skillsTitle: 'Мои навыки', projTitle: 'Мои проекты',
       p1Title: 'Личный сайт', p1Desc: 'Этот сайт — создан на React. Быстрый, красивый и для телефона.', view: 'Смотреть →',
-      p2Title: 'Интернет-магазин', p2Desc: 'Следующий проект — красивый магазин для телефона и компьютера.', soon: 'Скоро →',
+      p2Title: 'Касса магазина', p2Desc: 'Программа кассы для магазина — учёт продаж и товаров.', soon: 'Смотреть →',
+p3Title: 'Очередь в салон', p3Desc: 'Запись в очередь для салона в Худжанде, с телефона.',
       contactTitle: 'Свяжись со мной!',
       contactDesc: 'Для проекта, работы или вопроса — напишите, быстро отвечу.',
       footer: '© 2026 Kalonov Maqsud — Худжанд'
@@ -41,7 +43,8 @@ function App() {
       tech: 'Technologies', proj: 'Projects', passion: 'Passion',
       skillsTitle: 'My Skills', projTitle: 'My Projects',
       p1Title: 'Personal Website', p1Desc: 'This site — built with React. Fast, beautiful and mobile-friendly.', view: 'View →',
-      p2Title: 'Online Shop', p2Desc: 'Next project — a beautiful shop for phone and computer.', soon: 'Coming soon →',
+      p2Title: 'Shop Cash Register', p2Desc: 'Cash register program for a shop — sales and products.', soon: 'View →',
+p3Title: 'Salon Queue', p3Desc: 'Queue booking for a salon in Khujand, from phone.',
       contactTitle: 'Contact Me!',
       contactDesc: 'For project, work or question — write me, I will answer fast.',
       footer: '© 2026 Kalonov Maqsud — Khujand'
